@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+    <style>
+        textarea{
+            resize: none;
+        }
+        textarea:invalid{
+            border: 2px solid rgb(193, 20, 199);
+        }
+        
+    </style>
+</head>
+<body>
+    <h2>Dados cadastrais</h2>
+    
+    <form action="processa.php"  
+    name="cadastro" method="post" accept-charset="UTF-8">
+
+    <h3>Entrada de texto e senha</h3>
+
+        <label for="tnome">nome:</label><br>
+        <input type="text" id="tnome" size="60" 
+        placeholder="Digite seu nome aqui"><br>
+        <label for="tsobrenome">Sobrenome:</label><br>
+        <input type="text" id="tsobrenome"> <br>
+        <label for="tendereco">Endereço:</label><br>
+        <input type="text" id="tendereco" size="60"> <br>
+        <label for="tmail">Email:</label><br>
+        <input type="email" name="email" id="tmail" placeholder="Digite seu e-mail"><br>
+        <label for="tsenha">Senha:</label><br>
+        <input type="password" id="tsenha" maxlength="10"
+         required> <br>
+
+    <h3>Botão de rádio</h3>
+
+        <p>Sexo:</p>
+        <input type="radio" id="tm" value="m" name="sexo" checked><label for="tm">Masculino</label> <br>
+        <input type="radio" value="f" id="tf" name="sexo"><label for="tf">Feminino </label><br>
+        <input type="radio" value="n" name="sexo">Não declarado <br><br>  
+
+    <h3>Caixa de seleção com fieldset</h3>
+
+        <fieldset style="width: 400px;">
+
+        <legend>Selecione as opçoes de linguagem</legend>
+
+        <input type="checkbox" name="linguagem" value="c#" id="ling1">
+        <label for="ling1">C#</label><br>
+        <input type="checkbox" name="linguagem" value="java" id="ling2" checked>
+        <label for="ling2">java</label>
+
+        </fieldset>
+
+    <h3>Caixa de Listagem com menu</h3>
+        <!--caixa normal-->
+        <select name="tecno" id="tec">
+            <option value="C">C</option>
+            <option value="JAVA" >JAVA</option>
+            <option value="JAVASCRIPT">JAVASCRIPT</option>
+            <option value="PYTHON">PYTHON</option>
+            <option value="PHP">PHP</option>
+        </select>
+        <br>
+        <br>
+        <!--caixa multipla-->
+        <select name="tecno" id="tec" multiple size="3">
+            <option value="C">C</option>
+            <option value="JAVA" selected>JAVA</option>
+            <option value="JAVASCRIPT">JAVASCRIPT</option>
+            <option value="PYTHON">PYTHON</option>
+            <option value="PHP">PHP</option>
+        </select>
+        <br>
+        <br>
+        <!--caixa com grupos de opções-->
+        <select name="tecno" id="tec">
+            <optgroup label="Linguagens frontend">
+                <option value="html">html</option>
+                <option value="css">css</option>
+                <option value="JAVASCRIPT">html</option>
+            </optgroup>
+            <optgroup label="Linguagens backend">
+                <option value="php">php</option>
+                <option value="java">java</option>
+                <option value="mysql">mysql</option>
+            </optgroup>
+        </select>
+        <br>
+
+        <h3>Controles de data, hora, semana e mês</h3>
+
+        <label for="data">Data de nascimento:</label>
+        <input type="date" name="datanasc" id="data"> 
+        <br>
+        <label for="hora">Hora do cadastro:</label>
+        <input type="time" name="horanasc" id="hora"> 
+        <br>
+        <label for="semana">Semana de nascimento:</label>
+        <input type="week" name="semananasc" id="semana"> 
+        <br>
+        <label for="mes">Mês de nascimento:</label>
+        <input type="month" name="mesnasc" id="mes"> 
+        <br>
+
+        <h3>Caixa de texto</h3>
+
+        <label for="comentario">Digite seu comentário logo abaixo:</label><br>
+        <textarea name="coment" id="comentario" cols="30" 
+        rows="10" minlength="20" maxlength="300"></textarea>  
+        <br>
+        
+        <h3>Lista de dados</h3>
+        <label for="tbebida">Digite uma bebida:</label>
+        <input type="text" name="bebida" id="tbebida" 
+        list="bebidas">
+
+        <datalist id="bebidas">
+            <option value="vinho"></option>
+            <option value="cerveja"></option>
+            <option value="refrigerante"></option>
+            <option value="água"></option>
+        </datalist>
+        
+        <br>
+        <br>
+
+        <input type="submit" value="enviar">
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>      
+       
+
+    </form>
+</body>
+</html>
